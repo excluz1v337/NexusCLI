@@ -1,0 +1,113 @@
+{
+  "rows": [
+    250,
+    300,
+    120
+  ],
+  "dimensions": [
+    112,
+    32
+  ],
+  "refresh_cycles": 60,
+  "filters_per_pane": 24,
+  "sampler_delay_ms": 15,
+  "refresh_elapsed_ms": {
+    "n": 60,
+    "min": 29.93,
+    "median": 70.2,
+    "p95": 320.59,
+    "max": 458.2
+  },
+  "refresh_render_ms": {
+    "n": 60,
+    "min": 10.97,
+    "median": 24.29,
+    "p95": 66.09,
+    "max": 419.99
+  },
+  "filter_elapsed_ms": {
+    "n": 72,
+    "min": 5.41,
+    "median": 25.9,
+    "p95": 168.83,
+    "max": 275.32
+  },
+  "filter_render_ms": {
+    "n": 74,
+    "min": 0.95,
+    "median": 8.63,
+    "p95": 25.37,
+    "max": 234.18
+  },
+  "event_loop_lag_ms": {
+    "n": 319,
+    "min": 0.12,
+    "median": 21.93,
+    "p95": 214.76,
+    "max": 772.23
+  },
+  "resource_checkpoints": [
+    {
+      "stage": "warmup",
+      "rss_mib": 42.609,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "refresh_20",
+      "rss_mib": 44.777,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "refresh_40",
+      "rss_mib": 45.266,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "refresh_60",
+      "rss_mib": 45.355,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "filter_processes",
+      "rss_mib": 45.449,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "filter_ports",
+      "rss_mib": 47.086,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "filter_docker",
+      "rss_mib": 47.227,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "end",
+      "rss_mib": 47.242,
+      "fds": 7,
+      "threads": 2
+    }
+  ],
+  "max_concurrent_collectors": 1,
+  "slow_sampler": {
+    "terminal": [
+      50,
+      18
+    ],
+    "tab_pilot_press_ms": 358.16,
+    "duplicate_refresh_requests": 100,
+    "collector_starts": 1,
+    "max_concurrent_collectors": 1,
+    "tab_switch_while_collecting_verified": true
+  },
+  "selection_preserved": true,
+  "real_mutating_actions": 0
+}

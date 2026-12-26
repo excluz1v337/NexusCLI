@@ -1,0 +1,113 @@
+{
+  "rows": [
+    250,
+    300,
+    120
+  ],
+  "dimensions": [
+    112,
+    32
+  ],
+  "refresh_cycles": 60,
+  "filters_per_pane": 24,
+  "sampler_delay_ms": 15,
+  "refresh_elapsed_ms": {
+    "n": 60,
+    "min": 44.67,
+    "median": 131.57,
+    "p95": 643.22,
+    "max": 1407.29
+  },
+  "refresh_render_ms": {
+    "n": 60,
+    "min": 25.37,
+    "median": 82.11,
+    "p95": 187.69,
+    "max": 376.02
+  },
+  "filter_elapsed_ms": {
+    "n": 72,
+    "min": 28.17,
+    "median": 82.08,
+    "p95": 360.85,
+    "max": 507.69
+  },
+  "filter_render_ms": {
+    "n": 72,
+    "min": 11.91,
+    "median": 36.35,
+    "p95": 324.87,
+    "max": 460.41
+  },
+  "event_loop_lag_ms": {
+    "n": 340,
+    "min": 0.25,
+    "median": 50.62,
+    "p95": 407.76,
+    "max": 1121.71
+  },
+  "resource_checkpoints": [
+    {
+      "stage": "warmup",
+      "rss_mib": 51.418,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "refresh_20",
+      "rss_mib": 51.949,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "refresh_40",
+      "rss_mib": 52.406,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "refresh_60",
+      "rss_mib": 52.422,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "filter_processes",
+      "rss_mib": 52.434,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "filter_ports",
+      "rss_mib": 52.703,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "filter_docker",
+      "rss_mib": 52.715,
+      "fds": 7,
+      "threads": 2
+    },
+    {
+      "stage": "end",
+      "rss_mib": 52.723,
+      "fds": 7,
+      "threads": 2
+    }
+  ],
+  "max_concurrent_collectors": 1,
+  "slow_sampler": {
+    "terminal": [
+      50,
+      18
+    ],
+    "tab_pilot_press_ms": 290.83,
+    "duplicate_refresh_requests": 100,
+    "collector_starts": 1,
+    "max_concurrent_collectors": 1,
+    "tab_switch_while_collecting_verified": true
+  },
+  "selection_preserved": true,
+  "real_mutating_actions": 0
+}

@@ -1,0 +1,27 @@
+{
+  "dimensions": 768,
+  "rows_per_batch_call": 1024,
+  "repeats": 4,
+  "http_requests_mock": 128,
+  "seconds": [
+    1.57,
+    2.051,
+    1.536,
+    1.623
+  ],
+  "median_s": 1.596,
+  "rss_after_gc_mib": [
+    110.1,
+    125.2,
+    126.1,
+    126.1
+  ],
+  "descriptors": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "tracemalloc_peak_mib": 25.6,
+  "tracemalloc_end_mib": 0.0
+}

@@ -1,0 +1,6 @@
+include README.md LICENSE CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include nexuscli.example.toml .pre-commit-hooks.yaml
+include uv.lock
+recursive-include docs *.md *.svg *.png *.txt *.json *.py
+recursive-include plugins *.py
+recursive-include tests *.py

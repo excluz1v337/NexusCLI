@@ -1,0 +1,8 @@
+- id: nexuscli-review
+  name: NexusCLI staged diff review
+  description: Local heuristic review; blocks on high-level warnings.
+  entry: nexuscli --provider offline review --fail-on high
+  language: python
+  pass_filenames: false
+  always_run: true
+  stages: [pre-commit]

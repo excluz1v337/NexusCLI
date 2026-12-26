@@ -1,0 +1,165 @@
+{
+  "files_requested": 7500,
+  "vector_dim": 384,
+  "platform": "Linux",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "initial_process": {
+    "rss_bytes": 16740352,
+    "peak_rss_kib": 16256,
+    "fd_count": 4
+  },
+  "corpus_generation_seconds": 0.34023665800003755,
+  "initial_scan": {
+    "seconds": 8.866223254999966,
+    "stats": {
+      "files": 7500,
+      "chunks": 7500,
+      "indexed": 7500,
+      "unchanged": 0,
+      "skipped": 0,
+      "deleted": 0,
+      "errors": 0,
+      "warnings": [],
+      "embedding_errors": 0,
+      "embedded": 7500,
+      "truncated": 0,
+      "vector_available": true
+    },
+    "provider": {
+      "calls": 469,
+      "items": 7500,
+      "provider_seconds": 0.6543920060000232
+    },
+    "process": {
+      "rss_bytes": 24608768,
+      "peak_rss_kib": 23776,
+      "fd_count": 7
+    }
+  },
+  "unchanged_scan": {
+    "seconds": 0.47080733000001374,
+    "stats": {
+      "files": 7500,
+      "chunks": 7500,
+      "indexed": 0,
+      "unchanged": 7500,
+      "skipped": 0,
+      "deleted": 0,
+      "errors": 0,
+      "warnings": [],
+      "embedding_errors": 0,
+      "embedded": 0,
+      "truncated": 0,
+      "vector_available": true
+    },
+    "provider": {
+      "calls": 0,
+      "items": 0,
+      "provider_seconds": 0.0
+    },
+    "process": {
+      "rss_bytes": 24612864,
+      "peak_rss_kib": 23776,
+      "fd_count": 7
+    }
+  },
+  "incremental_scan": {
+    "seconds": 0.9569640410000488,
+    "stats": {
+      "files": 7450,
+      "chunks": 7450,
+      "indexed": 150,
+      "unchanged": 7300,
+      "skipped": 0,
+      "deleted": 100,
+      "errors": 0,
+      "warnings": [],
+      "embedding_errors": 0,
+      "embedded": 150,
+      "truncated": 0,
+      "vector_available": true
+    },
+    "provider": {
+      "calls": 10,
+      "items": 150,
+      "provider_seconds": 0.017900872999916828
+    },
+    "process": {
+      "rss_bytes": 24621056,
+      "peak_rss_kib": 23904,
+      "fd_count": 7
+    }
+  },
+  "size_while_open": {
+    "nexus.db-shm": 32768,
+    "nexus.db-wal": 4301312,
+    "nexus.db.scan.lock": 0,
+    "nexus.db": 27369472
+  },
+  "hybrid_queries": {
+    "queries": 150,
+    "p50_ms": 21.847381500009533,
+    "p95_ms": 77.43879100002005,
+    "min_ms": 13.752661000012267,
+    "max_ms": 85.34213699999782,
+    "sum_seconds": 4.805946201999973,
+    "target_top1": 150,
+    "target_in_top10": 150,
+    "modes": [
+      "hybrid"
+    ],
+    "process": {
+      "rss_bytes": 24694784,
+      "peak_rss_kib": 23904,
+      "fd_count": 7
+    }
+  },
+  "lexical_queries": {
+    "queries": 150,
+    "p50_ms": 0.26742750000607884,
+    "p95_ms": 3.9358550000088144,
+    "min_ms": 0.1560720000384208,
+    "max_ms": 9.976333999986764,
+    "sum_seconds": 0.1274178930002563,
+    "target_top1": 150,
+    "target_in_top10": 150,
+    "modes": [
+      "lexical"
+    ],
+    "process": {
+      "rss_bytes": 25686016,
+      "peak_rss_kib": 24476,
+      "fd_count": 9
+    }
+  },
+  "lock_contention": {
+    "rejected": true,
+    "seconds": 6.089999999403517e-05,
+    "message": "another index scan is running; retry when it finishes"
+  },
+  "after_lexical_close": {
+    "rss_bytes": 24829952,
+    "peak_rss_kib": 24604,
+    "fd_count": 8
+  },
+  "size_after_close": {
+    "nexus.db.scan.lock": 0,
+    "nexus.db": 27369472
+  },
+  "after_close": {
+    "rss_bytes": 24662016,
+    "peak_rss_kib": 24604,
+    "fd_count": 4
+  },
+  "fd_delta_after_close": 0,
+  "sqlite": {
+    "page_count": 6682,
+    "freelist_count": 31,
+    "integrity_check": "ok"
+  },
+  "provider_total": {
+    "calls": 630,
+    "items": 7801,
+    "provider_seconds": 0.6992369149998012
+  }
+}

@@ -1,0 +1,13 @@
+# Copy to a user-owned config path, or select via --config.
+# Plugins and MCP servers execute code: configure only code you trust.
+[plugins.example]
+path = "./plugins/example.py"
+
+# Optional: uncomment and use the exact Python executable from an environment
+# with the mcp SDK installed. The included sample server performs a local echo.
+# [mcp.servers.echo]
+# command = "/absolute/path/to/venv/bin/python"
+# args = ["plugins/mcp_echo.py"]
+# tools = ["echo"]
+# timeout = 20.0
+# inherit_env = []

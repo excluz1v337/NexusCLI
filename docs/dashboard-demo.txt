@@ -1,0 +1,180 @@
+NexusCLI · terminal dashboard walkthrough
+Actual headless Textual render, 100 columns × 26 rows. Synthetic DEMO DATA only.
+Colors and control codes omitted (see dashboard.png for the full color UI).
+Bar fills and selected rows depend on terminal colors and are not discernible here.
+Regenerate: uv run --locked python docs/render-dashboard-demo.py
+Relative process ages can differ by a few seconds on each run; Q quits the live app.
+
+01 / Processes — F5 refreshes
+=============================
+ NEXUS / SYSTEM   ◉ LIVE  [?]                                                              UP 23:56
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌──────────────────────┐┌───────────────────────┐┌──────────────────────┐┌───────────────────────┐
+ │ CPU                  ││ MEM                   ││ DISK                 ││ NET                   │
+ │  37.8%  ━━━━━━━━     ││  54.1%  ━━━━━━━━      ││  62.4%  ━━━━━━━━     ││ ↓ 45.9 KiB/s          │
+ │ All logical cores    ││ 8.7 / 16.0 GiB        ││ / · 49.9 / 80.0 GiB  ││ ↑ 11.2 KiB/s          │
+ └──────────────────────┘└───────────────────────┘└──────────────────────┘└───────────────────────┘
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │  /  Filter current table by name, PID, port or status…                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+  1  PROCESSES  2  PORTS  3  DOCKER
+ ╸━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  6 of 6 processes · highest CPU first · DEMO DATA
+  PID      PROCESS                 CPU %     MEM %     STATUS        OWNER               AGE
+  8123     python                   36.2%      5.1%    running       demo                00:52:02
+  9280     node                     21.7%      2.4%    running       demo                01:25:00
+  6225     postgres                  8.4%      6.2%    sleeping      demo                02:36:50
+  18724    pytest                    5.7%      1.3%    running       demo                00:00:24
+  10106    redis-server              3.3%      1.8%    sleeping      demo                03:29:20
+  12680    ollama                    0.8%     12.1%    sleeping      demo                06:03:00
+
+
+                                                                                                ▏
+  LIVE  |  Local only · no command-line or environment data collected
+ 1 Processes  2 Ports  3 Docker  / Filter  f5 Refresh  space Pause  x Terminate  r Restart  ? Help
+
+02 / Filter — type redis
+========================
+ NEXUS / SYSTEM   ◉ LIVE  [?]                                                              UP 23:56
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌──────────────────────┐┌───────────────────────┐┌──────────────────────┐┌───────────────────────┐
+ │ CPU                  ││ MEM                   ││ DISK                 ││ NET                   │
+ │  37.8%  ━━━━━━━━     ││  54.1%  ━━━━━━━━      ││  62.4%  ━━━━━━━━     ││ ↓ 45.9 KiB/s          │
+ │ All logical cores    ││ 8.7 / 16.0 GiB        ││ / · 49.9 / 80.0 GiB  ││ ↑ 11.2 KiB/s          │
+ └──────────────────────┘└───────────────────────┘└──────────────────────┘└───────────────────────┘
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │  redis                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+  1  PROCESSES  2  PORTS  3  DOCKER
+ ╸━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  6 of 6 processes · highest CPU first · DEMO DATA · 1 match filter
+  PID      PROCESS                 CPU %     MEM %     STATUS        OWNER               AGE
+  10106    redis-server              3.3%      1.8%    sleeping      demo                03:29:21
+
+
+
+
+
+
+
+                                                                                                ▏
+  LIVE  |  Local only · no command-line or environment data collected
+ / Filter  f5 Refresh
+
+03 / Listening ports — press 2
+==============================
+ NEXUS / SYSTEM   ◉ LIVE  [?]                                                              UP 23:56
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌──────────────────────┐┌───────────────────────┐┌──────────────────────┐┌───────────────────────┐
+ │ CPU                  ││ MEM                   ││ DISK                 ││ NET                   │
+ │  37.8%  ━━━━━━━━     ││  54.1%  ━━━━━━━━      ││  62.4%  ━━━━━━━━     ││ ↓ 45.9 KiB/s          │
+ │ All logical cores    ││ 8.7 / 16.0 GiB        ││ / · 49.9 / 80.0 GiB  ││ ↑ 11.2 KiB/s          │
+ └──────────────────────┘└───────────────────────┘└──────────────────────┘└───────────────────────┘
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │  /  Filter current table by name, PID, port or status…                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+  1  PROCESSES  2  PORTS  3  DOCKER
+ ━━━━━━━━━━━━━━╸━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  6 of 6 sockets · TCP listeners + bound UDP · DEMO DATA
+  PROTO   PORT     LOCAL ADDRESS                           PID      PROCESS
+  TCP     3000     127.0.0.1                               9280     node
+  UDP     5353     ::                                      —        —
+  TCP     5432     127.0.0.1                               6225     postgres
+  TCP     6379     127.0.0.1                               10106    redis-server
+  TCP     8000     127.0.0.1                               8123     python
+  TCP     11434    127.0.0.1                               12680    ollama
+
+
+
+  LIVE  |  Local only · no command-line or environment data collected
+ 1 Processes  2 Ports  3 Docker  / Filter  f5 Refresh  space Pause  x Terminate  r Restart  ? Help
+
+04 / Local Docker — press 3
+===========================
+ NEXUS / SYSTEM   ◉ LIVE  [?]                                                              UP 23:56
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌──────────────────────┐┌───────────────────────┐┌──────────────────────┐┌───────────────────────┐
+ │ CPU                  ││ MEM                   ││ DISK                 ││ NET                   │
+ │  37.8%  ━━━━━━━━     ││  54.1%  ━━━━━━━━      ││  62.4%  ━━━━━━━━     ││ ↓ 45.9 KiB/s          │
+ │ All logical cores    ││ 8.7 / 16.0 GiB        ││ / · 49.9 / 80.0 GiB  ││ ↑ 11.2 KiB/s          │
+ └──────────────────────┘└───────────────────────┘└──────────────────────┘└───────────────────────┘
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │  /  Filter current table by name, PID, port or status…                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+  1  PROCESSES  2  PORTS  3  DOCKER
+ ━━━━━━━━━━━━━━━━━━━━━━━━╸━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  3 containers · synthetic local daemon · DEMO DATA
+  ID            CONTAINER               IMAGE                        STATE       STATUS
+  aaaaaaaaaaaa  nexus-db                postgres:16                  running     Up 4 minutes
+  bbbbbbbbbbbb  nexus-cache             redis:7                      running     Up 4 minutes
+  cccccccccccc  worker                  example/worker:dev           exited      Exited 2m ago
+
+
+
+
+
+                                                                                           ▋
+  LIVE  |  Local only · no command-line or environment data collected
+ 1 Processes  2 Ports  3 Docker  / Filter  f5 Refresh  space Pause  x Terminate  r Restart  ? Help
+
+05 / Restart confirmation — press R on selected container
+=========================================================
+ NEXUS / SYSTEM   ◉ LIVE  [?]                                                              UP 23:56
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌──────────────────────┐┌───────────────────────┐┌──────────────────────┐┌───────────────────────┐
+ │ CPU                  ││ MEM                   ││ DISK                 ││ NET                   │
+ │  37.8%  ━━━━━━┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓KiB/s          │
+ │ All logical co┃                                                                ┃KiB/s          │
+ └───────────────┃  RESTART CONTAINER?                                            ┃───────────────┘
+ ┌───────────────┃                                                                ┃───────────────┐
+ │  /  Filter cur┃  Container: nexus-db (aaaaaaaaaaaa)                            ┃               │
+ └───────────────┃  Local daemon: unix:///var/run/docker.sock                     ┃───────────────┘
+  1  PROCESSES  2┃                                                                ┃
+ ━━━━━━━━━━━━━━━━┃  Restart may interrupt running work. Docker receives the full  ┃━━━━━━━━━━━━━━━━
+  3 containers · ┃  sampled ID and the same local endpoint.                       ┃
+  ID            C┃                                                                ┃ATUS
+  aaaaaaaaaaaa  n┃                                     ▔▔▔▔▔▔▔▔▔▔▔▔ ▔▔▔▔▔▔▔▔▔▔▔▔  ┃ 4 minutes
+  bbbbbbbbbbbb  n┃                                        Cancel      Restart     ┃ 4 minutes
+  cccccccccccc  w┃                                     ▁▁▁▁▁▁▁▁▁▁▁▁ ▁▁▁▁▁▁▁▁▁▁▁▁  ┃ited 2m ago
+                 ┃                                                                ┃
+                 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+
+                                                                                           ▋
+  LIVE  |  Local only · no command-line or environment data collected
+ 1 Processes  2 Ports  3 Docker  / Filter  f5 Refresh  space Pause  x Terminate  r Restart  ? Help
+
+06 / Cancellation — press Esc; no action executed
+=================================================
+ NEXUS / SYSTEM   ◉ LIVE  [?]                                                              UP 23:56
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌──────────────────────┐┌───────────────────────┐┌──────────────────────┐┌───────────────────────┐
+ │ CPU                  ││ MEM                   ││ DISK                 ││ NET                   │
+ │  37.8%  ━━━━━━━━     ││  54.1%  ━━━━━━━━      ││  62.4%  ━━━━━━━━     ││ ↓ 45.9 KiB/s          │
+ │ All logical cores    ││ 8.7 / 16.0 GiB        ││ / · 49.9 / 80.0 GiB  ││ ↑ 11.2 KiB/s          │
+ └──────────────────────┘└───────────────────────┘└──────────────────────┘└───────────────────────┘
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │  /  Filter current table by name, PID, port or status…                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+  1  PROCESSES  2  PORTS  3  DOCKER
+ ━━━━━━━━━━━━━━━━━━━━━━━━╸━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  3 containers · synthetic local daemon · DEMO DATA
+  ID            CONTAINER               IMAGE                        STATE       STATUS
+  aaaaaaaaaaaa  nexus-db                postgres:16                  running     Up 4 minutes
+  bbbbbbbbbbbb  nexus-cache             redis:7                      running     Up 4 minutes
+  cccccccccccc  worker                  example/worker:dev           exited      Exited 2m ago
+
+
+
+
+
+                                                                                           ▋
+  LIVE  |  Action cancelled; nothing changed.
+ 1 Processes  2 Ports  3 Docker  / Filter  f5 Refresh  space Pause  x Terminate  r Restart  ? Help
