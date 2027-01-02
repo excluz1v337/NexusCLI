@@ -63,7 +63,7 @@ sse-starlette==4.0.2
 starlette==1.11.2
 textual==8.2.8
 twine==7.0.0
-typer==0.29.5
+typer==0.31.1
 typing-extensions==4.16.0
 typing-inspection==0.4.5
 urllib3==2.8.1
